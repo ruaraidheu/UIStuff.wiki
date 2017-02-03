@@ -89,3 +89,16 @@ spriteBatch.Begin();
 controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
 spriteBatch.End();
 ```
+
+And adding pausing.
+
+```C#
+spriteBatch.Begin();
+UIBase.Overlaytype olt = controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
+if (olt == Game || olt == Paused)
+{
+    //Will only be drawn at certain times
+}
+//Will always be drawn
+spriteBatch.End();
+```
