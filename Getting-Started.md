@@ -22,7 +22,7 @@ controller = new UIController();
 Add some menus.
 
 The UIBase is like a canvas that you paint various controls onto such as images, text, buttons, etc.
-It has a name so you can reference it easily later (Or reference "none" to get an invisible menu).
+It has a unique name so you can reference it easily later (Or reference "none" to get an invisible menu).
 The type specifies whether it is part of the world or overlayed (world is not implemented).
 The Overlaytype is returned by the update and draw methods so you can easily control whether the rest of your game is running or paused.
 The Controls, you can add as many as you like per base they are layered in order, so the first one is at the bottom and each succeeding one is drawn over the top.
