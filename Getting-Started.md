@@ -90,7 +90,7 @@ controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
 spriteBatch.End();
 ```
 
-And adding pausing.
+Or adding pausing.
 
 ```C#
 spriteBatch.Begin();
