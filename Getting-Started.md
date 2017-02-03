@@ -97,8 +97,8 @@ spriteBatch.Begin();
 UIBase.Overlaytype olt = controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
 if (olt == Game || olt == Paused)
 {
-    //Will only be drawn at certain times
+    //Code will only be drawn at certain times
 }
-//Will always be drawn
+//Code will always be drawn
 spriteBatch.End();
 ```
