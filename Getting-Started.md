@@ -68,6 +68,7 @@ controller.Add(
         //So on...
     )
 );
+controller.Switchto("example");
 ```
 
 Add the update in the update method in Game1.
