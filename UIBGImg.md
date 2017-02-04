@@ -17,6 +17,15 @@ UIBGImg draws a UIText with a UIImage background the same size as the text to th
 |col|The colour the font will be displayed in.|
 |_margin|[Not Implemented] Makes the image bigger than the text by the specified margin all around.|
 
+####ChangeImage
+|Name|Description|
+|---|---|
+|`ChangeImage(Texture2D img)`|Changes the background image.|
+
+|Parameter|Description|
+|---|---|
+|img|Image the background image will be changed to.|
+
 ####Draw
 |Name|Description|
 |---|---|
