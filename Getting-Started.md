@@ -14,9 +14,11 @@ UIController controller;
 ```
 
 Initialise it.
+You need to pass Game1 as the first parameter so the controller can change some of its properties.
+The second parameter states whether you want the mouse to be shown while in game (the menu is set to none or drawing is turned off), this can be changed using an overload of the Update method;
 
 ```C#
-controller = new UIController();
+controller = new UIController(this, false);
 ```
 
 Add some menus.
@@ -25,6 +27,7 @@ The UIBase is like a canvas that you paint various controls onto such as images,
 It has a unique name so you can reference it easily later (Or reference "none" to get an invisible menu).
 The type specifies whether it is part of the world or overlayed (world is not implemented).
 The Overlaytype is returned by the update and draw methods so you can easily control whether the rest of your game is running or paused.
+Showmouse says whether you want the mouse to be shown on that menu.
 The Controls, you can add as many as you like per base they are layered in order, so the first one is at the bottom and each succeeding one is drawn over the top.
 Each type of control has different parameters, a UIImage requires a Texture2D, UIText requires a string a spritefont and a color, etc. Although all of the have several shared properties, Positioning has three types: 
 
@@ -40,7 +43,7 @@ size (although UIText finds this automatically from the spritefont).
 
 ```C#
 controller.Add(
-    new UIBase("example", UIBase.Type.over, UIBase.Overlaytype.Menu,
+    new UIBase("example", UIBase.Type.over, UIBase.Overlaytype.Menu, false,
         //Background Image
         new UIImage(
             //You may want to use square instead to maintain aspect ratio
@@ -68,13 +71,13 @@ controller.Add(
 Add the update in the update method in Game1.
 
 ```C#
-controller.Update();
+controller.Update(Mouse.GetState(), gameTime);
 ```
 
 Or to add pausing capability.
 
 ```C#
-UIBase.Overlaytype olt = controller.Update();
+UIBase.Overlaytype olt = controller.Update(Mouse.GetState(), gameTime);
 if (olt == UIBase.Overlaytype.Game || olt == UIBase.Overlaytype.Running)
 {
     //Pausing Code
@@ -83,6 +86,7 @@ if (olt == UIBase.Overlaytype.Game || olt == UIBase.Overlaytype.Running)
 ```
 
 And finally the draw call.
+Passing the viewport means it can fully adapt to resolution changes.
 
 ```C#
 spriteBatch.Begin();
