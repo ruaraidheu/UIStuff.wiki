@@ -17,7 +17,7 @@ UIImage draws a Texture2D to the menu.
 ####Draw
 |Name|Description|
 |---|---|
-|Draw Method: Draw(SpriteBatch sb, Viewport v)|Draws the object. Is called by the UIBase that contains the object.|
+|Draw(SpriteBatch sb, Viewport v)|Draws the object. Is called by the UIBase that contains the object.|
 
 |Parameter|Description|
 |---|---|
