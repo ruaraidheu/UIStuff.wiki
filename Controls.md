@@ -1,2 +1,6 @@
+* [UIControl](https://github.com/ruaraidheu/UIStuff/wiki/UIControl)
 * [UIImage](https://github.com/ruaraidheu/UIStuff/wiki/UIImage)
 * [UIText](https://github.com/ruaraidheu/UIStuff/wiki/UIText)
+* [UIBGImg](https://github.com/ruaraidheu/UIStuff/wiki/UIBGImg)
+* [UIBGText](https://github.com/ruaraidheu/UIStuff/wiki/UIBGText)
+* [UIButton](https://github.com/ruaraidheu/UIStuff/wiki/UIButton)
