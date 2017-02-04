@@ -41,6 +41,8 @@ position (relative to origin).
 
 size (although UIText finds this automatically from the spritefont).
 
+The code below will add a background image called "bgimg" and put a title in the center 10% of the way down the viewport.
+
 ```C#
 controller.Add(
     new UIBase("example", UIBase.Type.over, UIBase.Overlaytype.Menu, false,
