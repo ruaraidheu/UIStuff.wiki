@@ -25,7 +25,7 @@ Add some menus.
 
 The UIBase is like a canvas that you paint various controls onto such as images, text, buttons, etc.
 It has a unique name so you can reference it easily later (Or reference "none" to get an invisible menu or "exit" to close the game).
-The type specifies whether it is part of the world or overlayed (world is not implemented).
+The type specifies whether it is part of the world, overlayed or partial (in a window) (world and partial is not implemented).
 The Overlaytype is returned by the update and draw methods so you can easily control whether the rest of your game is running or paused.
 Showmouse says whether you want the mouse to be shown on that menu.
 The Controls, you can add as many as you like per base they are layered in order, so the first one is at the bottom and each succeeding one is drawn over the top.
