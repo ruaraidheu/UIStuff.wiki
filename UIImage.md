@@ -3,7 +3,7 @@ UIImage draws a Texture2D to the menu.
 ####Constructor
 |Name|Description|
 |---|---|
-|UIImage(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img)|Constructs the object.|
+|`UIImage(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
@@ -17,7 +17,7 @@ UIImage draws a Texture2D to the menu.
 ####Draw
 |Name|Description|
 |---|---|
-|Draw(SpriteBatch sb, Viewport v)|Draws the object. Is called by the UIBase that contains the object.|
+|`Draw(SpriteBatch sb, Viewport v)`|Draws the object. Is called by the UIBase that contains the object.|
 
 |Parameter|Description|
 |---|---|
