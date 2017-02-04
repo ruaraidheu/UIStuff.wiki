@@ -28,5 +28,5 @@ Size is struct that contains size data.
 
 ####Example:
 ```C#
-new Point(4, 7);
+new Size(6);
 ```
