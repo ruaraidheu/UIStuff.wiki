@@ -3,7 +3,7 @@ UIText draws text to the menu via a SpriteFont.
 ####Constructor
 |Name|Description|
 |---|---|
-|UIText(Positioning p, Origin o, Alignment al, Point pos, Texture2D img, string txt, SpriteFont font, Color col)|Constructs the object.|
+|`UIText(Positioning p, Origin o, Alignment al, Point pos, Texture2D img, string txt, SpriteFont font, Color col)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
@@ -19,8 +19,8 @@ UIText draws text to the menu via a SpriteFont.
 ####Draw
 |Name|Description|
 |---|---|
-|Draw(SpriteBatch sb, Viewport v)|Draws the object. Is called by the UIBase that contains the object.|
-|Draw(SpriteBatch sb, Viewport v, Point parent)|Draws the object. Is called from UIBGText that contains the object.|
+|`Draw(SpriteBatch sb, Viewport v)`|Draws the object. Is called by the UIBase that contains the object.|
+|`Draw(SpriteBatch sb, Viewport v, Point parent)`|Draws the object. Is called from UIBGText that contains the object.|
 
 |Parameter|Description|
 |---|---|
@@ -31,9 +31,9 @@ UIText draws text to the menu via a SpriteFont.
 ####Changetext
 |Name|Description|
 |---|---|
-|Changetext(string s)|Updates the text.|
-|Changetext(string s, Color col)|Updates the text and colour.|
-|Changetext(string s, Color col, Spritebatch font)|Updates the text, colour, and font.|
+|`Changetext(string s)`|Updates the text.|
+|`Changetext(string s, Color col)`|Updates the text and colour.|
+|`Changetext(string s, Color col, Spritebatch font)`|Updates the text, colour, and font.|
 
 |Parameter|Description|
 |---|---|
