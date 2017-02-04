@@ -17,7 +17,7 @@ UIButton draws a UIBGImg that changes when hovered over or clicked. If clicked w
 |activateonrelease|Triggers button click when mouse button is released instead of when it's depressed. Must have _click not empty|
 |_click|The ButtonData that will be displayed while the mouse is depressed while hovering. To be seen activateonrelease must be set to true.|
 
-######Errors
+######Constructor-Errors
 |Error|Mode|Cause|
 |---|---|---|
 |You need to assign a click state to use activateonrelease.|Debug, activateonrelease will be set false in release mode.|ButtonData _click has some null values and can't be drawn. Set those values to a non null value.|
