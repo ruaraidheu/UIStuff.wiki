@@ -3,7 +3,7 @@ A UIBase contains controls and other data needed for a menu.
 ####Constructor
 |Name|Description|
 |---|---|
-|```UIBase(string _name, Type _t, Overlaytype _overlay, bool showmouse, params UIControl[] controls)```|Constructs the object.|
+|`UIBase(string _name, Type _t, Overlaytype _overlay, bool showmouse, params UIControl[] controls)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
