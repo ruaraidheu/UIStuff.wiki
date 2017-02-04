@@ -3,7 +3,7 @@ UIBGImg draws a UIText with a UIImage background the same size as the text to th
 ####Constructor
 |Name|Description|
 |---|---|
-|`UIBGImg(Positioning p, Origin o, Alignment al, Point pos, Texture2D img, string txt, SpriteFont font, Color col, int margin = 0)`|Constructs the object. Margin is not implemented.|
+|`UIBGImg(Positioning p, Origin o, Alignment al, Point pos, Texture2D img, string txt, SpriteFont font, Color col, int _margin = 0)`|Constructs the object. Margin is not implemented.|
 
 |Parameter|Description|
 |---|---|
@@ -15,7 +15,7 @@ UIBGImg draws a UIText with a UIImage background the same size as the text to th
 |txt|The text to be displayed.|
 |font|The font the text will be displayed in.|
 |col|The colour the font will be displayed in.|
-|margin|[Not Implemented] Makes the image bigger than the text by the specified margin all around.|
+|_margin|[Not Implemented] Makes the image bigger than the text by the specified margin all around.|
 
 ####Draw
 |Name|Description|
