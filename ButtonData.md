@@ -19,6 +19,6 @@ ButtonData is struct that contains a data that can be used to construct a button
 
 ####Example:
 ```C#
-new ButtonData(Content.Load<Texture2D>("img"), "Say Something.", Content.Load<SpriteFont>("somefont"), Color.AquaMarine;
+new ButtonData(Content.Load<Texture2D>("img"), "Say Something.", Content.Load<SpriteFont>("somefont"), Color.AquaMarine);
 ButtonData.Empty;
 ```
