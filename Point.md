@@ -4,7 +4,7 @@ Point is struct that contains position data.
 |Name|Description|
 |---|---|
 |`Point(float _x, float _y)`|Constructs the object.|
-|`Point(Vector2 v)`|Constructs the object from the X and Y  values of a Vector2.|
+|`Point(Vector2 v)`|Constructs the object from the X and Y values of a Vector2.|
 |`Point(float s)`|Constructs the object setting both values to s.|
 
 |Parameter|Description|
