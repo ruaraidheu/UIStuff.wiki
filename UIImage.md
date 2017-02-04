@@ -24,7 +24,7 @@ UIImage draws a Texture2D to the menu.
 |sb|The spritebatch the object will be drawn to.|
 |v|The graphics.graphicsdevice.Viewport that specifies the resolution.|
 
-Example:
+####Example:
 ```C#
 new UIImage(
     //You may want to use square instead to maintain aspect ratio
