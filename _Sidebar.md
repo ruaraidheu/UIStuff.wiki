@@ -1,4 +1,5 @@
 #Categories
+<div style="background-color:red; width:50px;height:50px;"></div>
 ####[Start](https://github.com/ruaraidheu/UIStuff/wiki/Start)
 ####[Controls](https://github.com/ruaraidheu/UIStuff/wiki/Controls)
 ####[Structs](https://github.com/ruaraidheu/UIStuff/wiki/Structs)  
