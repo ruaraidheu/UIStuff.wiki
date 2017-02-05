@@ -3,7 +3,7 @@ UITextBox is a control that allows text to be written in it.
 ####Constructor
 |Name|Description|
 |---|---|
-|`UITextBox(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col, TAlign ta, bool select)`|Constructs the object.|
+|`UITextBox(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col, TAlign ta, bool select, int maxchar)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
@@ -18,6 +18,7 @@ UITextBox is a control that allows text to be written in it.
 |col|The colour the text will be displayed in.|
 |ta|Alignment of the text.|
 |select|Whether or not to require the textbox to be selected with the mouse before text can be typed in it.|
+|maxchar|Maximum number of characters that can be typed.|
 
 ####Update
 |Name|Description|
