@@ -1,36 +1,37 @@
-UIBGText draws a UIImage to the menu with UIText centered in it.
+UITextBox is a control that allows text to be written in it.
 
 ####Constructor
 |Name|Description|
 |---|---|
-|`UIBGText(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col, TAlign ta)`|Constructs the object.|
+|`UITextBox(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col, TAlign ta, bool select)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
 |p|Whether the position and size are specified in pixels or percent. Square is the same as relative but preserves aspect ratio.|
 |o|Where on the UIBase (0, 0) is.|
-|al|Where on the UIBGText (0, 0) is.|
-|pos|Position of the UIBGText relative to (0, 0).|
-|size|Size of the UIBGText.|
+|al|Where on the UITextbox (0, 0) is.|
+|pos|Position of the UITextBox relative to (0, 0).|
+|size|Size of the UITextBox.|
 |img|The Texture2D that will be displayed.|
 |txt|The text that will be displayed|
 |font|The font the text will be displayed in.|
 |col|The colour the text will be displayed in.|
 |ta|Alignment of the text.|
+|select|Whether or not to require the textbox to be selected with the mouse before text can be typed in it.|
 
-####Draw
+####Update
 |Name|Description|
 |---|---|
-|`Draw(SpriteBatch sb, Viewport v)`|Draws the object. Is called by the UIBase that contains the object.|
+|string Update(MouseState m, GameTime gt)|Updates the object.|
 
 |Parameter|Description|
 |---|---|
-|sb|The spritebatch the object will be drawn to.|
-|v|The graphics.graphicsdevice.Viewport that specifies the resolution.|
+|m|MouseState with position and button states.|
+|gt|GameTime.|
 
 ####Example:
 ```C#
-new UIBGText(
+new UITextBox(
     //You may want to use square instead to maintain aspect ratio
     UIControl.Positioning.Relative,
     UIControl.Origin.TopLeft,
@@ -41,6 +42,7 @@ new UIBGText(
     "Text goes here",
     Content.Load<SpriteFont>("examplefont"),
     Color.White,
-    TAlign.Left
+    TAlign.Left,
+    true
 )
 ```
