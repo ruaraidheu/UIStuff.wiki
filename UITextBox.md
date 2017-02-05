@@ -38,7 +38,7 @@ new UITextBox(
     UIControl.Alignment.TopLeft,
     new Point(0, 0),
     new Size(25, 25),
-    Content.Load<Texture2D>("bgimg"),
+    controller.GetColor(Color.White),
     "Text goes here",
     Content.Load<SpriteFont>("examplefont"),
     Color.White,
