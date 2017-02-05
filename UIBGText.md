@@ -3,7 +3,7 @@ UIBGText draws a UIImage to the menu with UIText centered in it.
 ####Constructor
 |Name|Description|
 |---|---|
-|`UIBGText(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col)`|Constructs the object.|
+|`UIBGText(Positioning p, Origin o, Alignment al, Point pos, Size size, Texture2D img, string txt, SpriteFont font, Color col, TAlign ta)`|Constructs the object.|
 
 |Parameter|Description|
 |---|---|
@@ -16,6 +16,7 @@ UIBGText draws a UIImage to the menu with UIText centered in it.
 |txt|The text that will be displayed|
 |font|The font the text will be displayed in.|
 |col|The colour the text will be displayed in.|
+|ta|Alignment of the text.|
 
 ####Draw
 |Name|Description|
@@ -39,6 +40,7 @@ new UIBGText(
     Content.Load<Texture2D>("bgimg"),
     "Text goes here",
     Content.Load<SpriteFont>("examplefont"),
-    Color.White
+    Color.White,
+    TAlign.Left
 )
 ```
