@@ -74,13 +74,13 @@ controller.Switchto("example");
 Add the update in the update method in Game1.
 
 ```C#
-controller.Update(Mouse.GetState(), gameTime);
+controller.Update(gameTime);
 ```
 
 Or to add pausing capability.
 
 ```C#
-UIBase.Overlaytype olt = controller.Update(Mouse.GetState(), gameTime);
+UIBase.Overlaytype olt = controller.Update(gameTime);
 if (olt == UIBase.Overlaytype.Game || olt == UIBase.Overlaytype.Running)
 {
     //Pausing Code
@@ -93,7 +93,7 @@ Passing the viewport means it can fully adapt to resolution changes.
 
 ```C#
 spriteBatch.Begin();
-controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
+controller.Draw(spriteBatch);
 spriteBatch.End();
 ```
 
@@ -101,7 +101,7 @@ Or adding pausing.
 
 ```C#
 spriteBatch.Begin();
-UIBase.Overlaytype olt = controller.Draw(spriteBatch, graphics.GraphicsDevice.Viewport);
+UIBase.Overlaytype olt = controller.Draw(spriteBatch);
 if (olt == Game || olt == Paused)
 {
     //Code will only be drawn at certain times
