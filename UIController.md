@@ -25,27 +25,35 @@ UIController manages all of the menus (UIBase) contained in it, allowing easy sw
 |---|---|
 |Visible(bool b)|Sets visibility and functionality of menu.|
 
-####Update
+####GetColor
 |Name|Description|
 |---|---|
-|UIBase.Overlaytype Update(MouseState m, GameTime gt)|Updates the object.|
-|UIBase.Overlaytype Update(MouseState m, GameTime gt, bool mouseingame)|Updates the object.|
+|Texture2D GetColor(Color c)|Gets a one pixel Texture2D of specified color.|
 
 |Parameter|Description|
 |---|---|
-|m|MouseState with position and button states.|
+|gt|GameTime.|
+|c|Color the texture will be.|
+
+####Update
+|Name|Description|
+|---|---|
+|UIBase.Overlaytype Update(GameTime gt)|Updates the object.|
+|UIBase.Overlaytype Update(GameTime gt, bool mouseingame)|Updates the object.|
+
+|Parameter|Description|
+|---|---|
 |gt|GameTime.|
 |mouseingame|Sets visibility of mouse when menu not shown.|
 
 ####Draw
 |Name|Description|
 |---|---|
-|`UIBase.Overlaytype Draw(SpriteBatch sb, Viewport v)`|Draws the object. Is called by the UIBase that contains the object.|
+|`UIBase.Overlaytype Draw(SpriteBatch sb)`|Draws the object. Is called by the UIBase that contains the object.|
 
 |Parameter|Description|
 |---|---|
 |sb|The spritebatch the object will be drawn to.|
-|v|The graphics.graphicsdevice.Viewport that specifies the resolution.|
 
 ####Switchto
 |Name|Description|
