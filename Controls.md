@@ -4,3 +4,4 @@
 * [UIBGImg](https://github.com/ruaraidheu/UIStuff/wiki/UIBGImg)
 * [UIBGText](https://github.com/ruaraidheu/UIStuff/wiki/UIBGText)
 * [UIButton](https://github.com/ruaraidheu/UIStuff/wiki/UIButton)
+* [UITextBox](https://github.com/ruaraidheu/UIStuff/wiki/UITextBox)
