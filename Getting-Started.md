@@ -45,7 +45,7 @@ The code below will add a background image called "bgimg" and put a title in the
 
 ```C#
 controller.Add(
-    new UIBase("example", UIBase.Type.over, UIBase.Overlaytype.Menu, false,
+    new UIBase("example", UIBase.Type.over, "menu", false,
         //Background Image
         new UIImage(
             //You may want to use square instead to maintain aspect ratio
