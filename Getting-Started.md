@@ -84,7 +84,7 @@ string olt = controller.Update(gameTime);
 if (olt == "game")
 {
     if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || (Keyboard.GetState().IsKeyDown(Keys.Escape) && oldkeystate.IsKeyUp(Keys.Escape)))
-        controller.Switchto("pausetarg");
+        controller.Switchto("menu");
     //Game code
 }
 else if (olt == "pause")
