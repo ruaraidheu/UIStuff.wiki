@@ -80,12 +80,19 @@ controller.Update(gameTime);
 Or to add pausing capability.
 
 ```C#
-UIBase.Overlaytype olt = controller.Update(gameTime);
-if (olt == UIBase.Overlaytype.Game || olt == UIBase.Overlaytype.Running)
+string olt = controller.Update(gameTime);
+if (olt == "game")
 {
-    //Pausing Code
+    if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || (Keyboard.GetState().IsKeyDown(Keys.Escape) && oldkeystate.IsKeyUp(Keys.Escape)))
+        controller.Switchto("pausetarg");
+    //Game code
 }
-//Non-Pausing Code
+else if (olt == "pause")
+{
+    if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || (Keyboard.GetState().IsKeyDown(Keys.Escape) && oldkeystate.IsKeyUp(Keys.Escape)))
+        controller.Switchto("none");
+    //Pause code
+}
 ```
 
 And finally the draw call.
